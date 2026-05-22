@@ -1,0 +1,52 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+maven-wrapper.log
+
+# env / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# Java / Maven
+springboot/target/
+*.jar
+*.war
+
+# Vue
+vue/node_modules/
+vue/dist/
+
+# Python / RAG
+RAG-Agent/.venv/
+RAG-Agent/venv/
+RAG-Agent/__pycache__/
+RAG-Agent/**/*.pyc
+RAG-Agent/logs/
+RAG-Agent/models/
+RAG-Agent/vector_db/
+RAG-Agent/docs_disabled/
+RAG-Agent/*.pkl
+RAG-Agent/*.bin
+
+# archives / generated artifacts
+*.zip
+*.7z
+*.rar
+*.tmp
+*.swp
